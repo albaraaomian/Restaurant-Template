@@ -11,6 +11,7 @@ import {
 import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
+import { site } from "@/data/site";
 
 function NotFoundComponent() {
   return (
@@ -80,11 +81,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Crave Burgers" },
-      { name: "description", content: "Fresh smash burgers and hand-cut fries in Dearborn, Michigan." },
-      { name: "author", content: "Crave Burgers" },
-      { property: "og:title", content: "Crave Burgers" },
-      { property: "og:description", content: "Fresh smash burgers and hand-cut fries in Dearborn, Michigan." },
+      { title: site.name },
+      { name: "description", content: site.tagline },
+      { name: "author", content: site.name },
+      { property: "og:title", content: site.name },
+      { property: "og:description", content: site.tagline },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       
@@ -94,9 +95,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: appCss,
       },
-      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
+      { rel: "icon", href: site.favicon, type: "image/svg+xml" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
+      // Family names must match --font-sans and --font-display in src/styles.css.
+      // The CSS build only resolves local @import paths, so this link stays here.
       { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" },
     ],
   }),

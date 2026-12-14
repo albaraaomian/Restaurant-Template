@@ -1,6 +1,3 @@
-# Current tasks
-- [x] Create the complete Crave Burgers single-page demo and exact menu.
-- [x] Add in-memory cart, wing sauce choices, filtering, and Eastern-time hours.
-- [x] Check desktop and phone interactions and automated rules.
+# Template
 
-Launch details left for the owner: real Toast link, restaurant photos/logo, and The Bird’s Nest price.
+This folder is a reusable restaurant website. Business content lives in `src/data/site.ts`. See README.md for everything to edit when starting a new restaurant.

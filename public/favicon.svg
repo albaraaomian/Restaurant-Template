@@ -1,13 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <defs>
-    <clipPath id="bun">
-      <circle cx="32" cy="32" r="32"/>
-    </clipPath>
-  </defs>
-  <g clip-path="url(#bun)">
-    <rect width="64" height="64" fill="#F6B31A"/>
-    <rect y="40" width="64" height="24" fill="#F08C16"/>
-    <rect y="27" width="64" height="14" fill="#E2231A"/>
-  </g>
-  <text x="32" y="24" text-anchor="middle" fill="#fff" font-family="Impact, 'Arial Black', sans-serif" font-size="15.5" letter-spacing="0.2">CRAVE</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img">
+  <title>LOGO</title>
+  <rect width="64" height="64" rx="12" fill="#111111"/>
+  <circle cx="32" cy="32" r="14" fill="none" stroke="#e0b03a" stroke-width="4"/>
 </svg>

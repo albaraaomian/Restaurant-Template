@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img">
+  <title>PHOTO</title>
+  <rect width="1200" height="800" fill="#d5cbbd"/>
+  <g fill="none" stroke="#5e574e" stroke-width="7" stroke-linejoin="round">
+    <rect x="456.0" y="240.0" width="288.0" height="192.0" rx="14.4"/>
+    <circle cx="600.0" cy="320.0" r="36.0"/>
+    <path d="480.0 400.0 l72.0 40.0 l168.0 -64.0"/>
+  </g>
+  <text x="50%" y="544.0" text-anchor="middle" font-family="Georgia, serif" font-size="43" fill="#3c3832">PHOTO</text>
+</svg>
